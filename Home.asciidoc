@@ -1,0 +1,35 @@
+Welcome to the _github-pages-challenge-AlexKitipov.kitipov.net wiki!
+
+Project Overview
+🔎 About the Project
+Кратко описание на проекта – какво представлява, защо е създаден, какво го прави уникален. Пример: „This repository hosts the experimental lab of Algorithm of the Day, where AI and humans co‑create rituals, music, and commentary. It also serves as a template for building personal sites with GitHub Pages.“
+
+🎯 Goals
+Да документира и архивира експерименти.
+
+Да служи като пример за други потребители на GitHub Pages.
+
+Да развива ансамбъл от технически и артистични формати.
+
+Да бъде портал към личния домейн kitipov.net.
+
+📂 Current Status
+DNS propagation in progress (домейнът се активира).
+
+Първи снимки и README галерия вече са качени.
+
+Workflow за Jekyll Docker е конфигуриран.
+
+🔗 Links
+🌐 Main site – kitipov.net
+
+📖 GitHub repository
+
+🎙️ Algorithm of the Day podcast (линк към епизоди, когато са готови)
+
+🛠️ How to Contribute
+Check issues labeled good first issue.
+
+Submit pull requests for improvements in documentation or design.
+
+Share feedback in Discussions.
